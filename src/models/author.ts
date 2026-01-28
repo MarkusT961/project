@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 
-export type Author = {
+export interface Author {
     name: string,
     books: string[]
 }
